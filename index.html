@@ -3,11 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <title>Anmol MTK App – India's Most Trusted Matka Platform</title>
-  <meta name="description" content="Anmol MTK – India ka sabse trusted matka platform. 500K+ active users. Fast, Secure aur Easy withdrawal. Abhi download karo!" />
+  <title>Anmol App – India's Most Trusted App</title>
+  <meta name="description" content="Anmol App – India ka most trusted app. Fast, Secure aur Easy. Abhi download karo!" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ===== FACEBOOK PIXEL ===== -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '924991370490713');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=924991370490713&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- ===== END FACEBOOK PIXEL ===== -->
+
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -16,10 +36,9 @@
       --gold-light: #ffd166;
       --gold-dark: #c8820a;
       --red: #e63030;
-      --dark: #0d0d0d;
-      --dark2: #141414;
-      --dark3: #1a1a1a;
-      --card-bg: #1c1208;
+      --dark: #0a0a0a;
+      --dark2: #131313;
+      --dark3: #1c1c1c;
     }
 
     html { scroll-behavior: smooth; }
@@ -34,631 +53,586 @@
 
     body::before {
       content: '';
-      position: fixed;
-      inset: 0;
+      position: fixed; inset: 0;
       background:
-        radial-gradient(ellipse 80% 40% at 50% -10%, rgba(245,166,35,0.18) 0%, transparent 70%),
-        radial-gradient(ellipse 60% 30% at 80% 90%, rgba(230,48,48,0.12) 0%, transparent 60%);
-      pointer-events: none;
-      z-index: 0;
+        radial-gradient(ellipse 90% 45% at 50% -5%, rgba(245,166,35,0.12) 0%, transparent 68%),
+        radial-gradient(ellipse 55% 28% at 85% 92%, rgba(230,48,48,0.08) 0%, transparent 55%);
+      pointer-events: none; z-index: 0;
     }
 
+
+
+    /* ───── PAGE WRAP ───── */
     .page-wrap {
-      position: relative;
-      z-index: 1;
-      max-width: 480px;
-      margin: 0 auto;
-      padding: 0 0 60px;
+      position: relative; z-index: 1;
+      max-width: 480px; margin: 0 auto;
+      padding: 0 0 90px;
     }
 
-    /* MARQUEE */
-    .marquee-bar {
+    /* ───── TOP BAR ───── */
+    .top-bar {
       background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
-      color: #000;
-      font-weight: 700;
-      font-size: 13px;
-      padding: 8px 0;
-      overflow: hidden;
-      white-space: nowrap;
+      color: #000; font-weight: 700; font-size: 13px;
+      padding: 9px 0; overflow: hidden; white-space: nowrap;
     }
     .marquee-inner {
       display: inline-block;
-      animation: marquee 18s linear infinite;
+      animation: marquee 20s linear infinite;
     }
     @keyframes marquee {
-      0% { transform: translateX(100vw); }
+      0%   { transform: translateX(100vw); }
       100% { transform: translateX(-100%); }
     }
 
-    /* HERO */
+    /* ───── HERO ───── */
     .hero {
       text-align: center;
-      padding: 32px 20px 24px;
+      padding: 32px 24px 20px;
     }
 
     .logo-ring {
-      width: 110px;
-      height: 110px;
+      width: 108px; height: 108px;
       border-radius: 50%;
       border: 3px solid var(--gold);
-      box-shadow: 0 0 0 4px rgba(245,166,35,0.25), 0 0 30px rgba(245,166,35,0.4);
+      box-shadow: 0 0 0 5px rgba(245,166,35,0.18), 0 0 36px rgba(245,166,35,0.38);
       overflow: hidden;
-      margin: 0 auto 6px;
-      position: relative;
-      animation: pulse-ring 2.4s ease-in-out infinite;
+      margin: 0 auto 14px;
+      animation: pulse-ring 2.6s ease-in-out infinite;
     }
     @keyframes pulse-ring {
-      0%, 100% { box-shadow: 0 0 0 4px rgba(245,166,35,0.25), 0 0 30px rgba(245,166,35,0.4); }
-      50%       { box-shadow: 0 0 0 8px rgba(245,166,35,0.15), 0 0 50px rgba(245,166,35,0.6); }
-    }
-    .logo-ring img {
-      width: 100%; height: 100%; object-fit: cover;
+      0%,100% { box-shadow: 0 0 0 5px rgba(245,166,35,0.18), 0 0 36px rgba(245,166,35,0.38); }
+      50%      { box-shadow: 0 0 0 9px rgba(245,166,35,0.10), 0 0 55px rgba(245,166,35,0.58); }
     }
 
-    .verified-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: linear-gradient(135deg, #1a3a1a, #0d260d);
-      border: 1px solid #2ecc71;
-      border-radius: 20px;
-      font-size: 11px;
-      color: #2ecc71;
-      font-weight: 600;
-      padding: 3px 10px;
-      margin-bottom: 18px;
+    /* Green verified pill */
+    .verified-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: linear-gradient(135deg, #0d2e0d, #1a3a1a);
+      border: 1px solid #27ae60;
+      border-radius: 30px;
+      font-size: 11px; color: #2ecc71; font-weight: 700;
+      padding: 4px 14px; margin-bottom: 16px;
     }
-    .verified-badge::before { content: 'checkmark'; font-style: normal; font-size: 12px; }
 
+    /* Main title */
     .hero-title {
-      font-size: 36px;
-      font-weight: 900;
-      line-height: 1.1;
-      margin-bottom: 8px;
-      letter-spacing: -0.5px;
+      font-size: 40px; font-weight: 900;
+      line-height: 1.05; letter-spacing: -0.5px;
+      margin-bottom: 4px;
     }
-    .hero-title .dash { color: #aaa; font-weight: 400; }
-    .hero-title .brand-red { color: var(--red); }
-    .hero-title .brand-white { color: #fff; }
+    .t-dash  { color: #999; font-weight: 400; }
+    .t-red   { color: var(--red); }
+    .t-white { color: #fff; }
+    .t-app   { font-size: 30px; font-weight: 900; color: #fff; display: block; margin-bottom: 18px; }
 
-    .stats-row {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin: 14px 0 10px;
+    /* Stat + trust row */
+    .meta-row {
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
     }
-    .stat-chip {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(245,166,35,0.3);
-      border-radius: 20px;
-      padding: 5px 14px;
-      font-size: 13px;
-      font-weight: 600;
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(245,166,35,0.25);
+      border-radius: 30px; padding: 6px 18px;
+      font-size: 14px; font-weight: 600; color: #f0e6cc;
     }
-    .stat-chip .icon { font-size: 16px; }
-
-    .trust-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: linear-gradient(135deg, rgba(245,166,35,0.15), rgba(200,130,10,0.1));
-      border: 1px solid rgba(245,166,35,0.5);
-      border-radius: 8px;
-      padding: 8px 18px;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--gold);
-      margin: 8px auto 0;
+    .trust-line {
+      font-size: 15px; font-weight: 800; color: var(--gold);
+      display: flex; align-items: center; gap: 6px;
     }
 
-    /* HINDI CTA */
+    /* ───── HINDI CTA ───── */
     .hindi-cta {
       font-family: 'Noto Sans Devanagari', sans-serif;
-      font-size: 16px;
-      font-weight: 600;
-      color: #e0e0e0;
+      font-size: 17px; font-weight: 600; color: #ddd;
       text-align: center;
-      padding: 18px 24px 6px;
-      line-height: 1.6;
+      padding: 20px 28px 10px;
+      line-height: 1.7;
     }
 
-    /* DOWNLOAD BUTTON */
-    .btn-wrap { padding: 14px 24px; }
+    /* ───── DOWNLOAD BUTTON ───── */
+    .btn-wrap { padding: 10px 22px 6px; }
+
     .btn-download {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      width: 100%;
-      padding: 18px 28px;
-      border-radius: 50px;
-      border: none;
-      cursor: pointer;
-      font-size: 22px;
-      font-weight: 800;
-      color: #1a0a00;
-      text-decoration: none;
-      letter-spacing: 0.5px;
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(135deg, #c8820a 0%, #f5a623 40%, #ffd166 60%, #c8820a 100%);
-      box-shadow: 0 4px 0 #7a4d00, 0 8px 30px rgba(245,166,35,0.5), inset 0 1px 0 rgba(255,255,255,0.3);
-      transition: transform 0.15s, box-shadow 0.15s;
-      animation: btn-glow 2s ease-in-out infinite;
+      display: flex; align-items: center; justify-content: center; gap: 14px;
+      width: 100%; padding: 20px 28px;
+      border-radius: 60px; border: none; cursor: pointer;
+      text-decoration: none; position: relative; overflow: hidden;
+      /* Brown-to-orange pill — matches screenshot exactly */
+      background: linear-gradient(180deg, #d98514 0%, #b86500 55%, #8a4c00 100%);
+      box-shadow: 0 5px 0 #5c3200, 0 10px 35px rgba(210,120,10,0.50),
+                  inset 0 1px 0 rgba(255,220,130,0.30);
+      transition: transform 0.13s, box-shadow 0.13s;
+      animation: btn-pulse 2.4s ease-in-out infinite;
     }
-    @keyframes btn-glow {
-      0%, 100% { box-shadow: 0 4px 0 #7a4d00, 0 8px 30px rgba(245,166,35,0.5), inset 0 1px 0 rgba(255,255,255,0.3); }
-      50%       { box-shadow: 0 4px 0 #7a4d00, 0 8px 50px rgba(245,166,35,0.8), inset 0 1px 0 rgba(255,255,255,0.3); }
+    @keyframes btn-pulse {
+      0%,100% { box-shadow: 0 5px 0 #5c3200, 0 10px 35px rgba(210,120,10,0.50), inset 0 1px 0 rgba(255,220,130,0.30); }
+      50%      { box-shadow: 0 5px 0 #5c3200, 0 10px 55px rgba(210,120,10,0.80), inset 0 1px 0 rgba(255,220,130,0.30); }
     }
     .btn-download:active {
-      transform: translateY(3px);
-      box-shadow: 0 1px 0 #7a4d00, 0 4px 20px rgba(245,166,35,0.4), inset 0 1px 0 rgba(255,255,255,0.3);
+      transform: translateY(4px);
+      box-shadow: 0 1px 0 #5c3200, 0 4px 18px rgba(210,120,10,0.4), inset 0 1px 0 rgba(255,220,130,0.30);
     }
     .btn-download::after {
       content: '';
-      position: absolute;
-      top: 0; left: -100%;
-      width: 60%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
-      animation: shimmer 2.5s infinite;
+      position: absolute; top: 0; left: -100%; width: 55%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.16), transparent);
+      animation: shimmer 3s infinite;
     }
-    @keyframes shimmer {
-      0%   { left: -100%; }
-      100% { left: 200%; }
-    }
-    .btn-icon {
-      width: 32px; height: 32px;
-      background: rgba(0,0,0,0.3);
-      border-radius: 50%;
+    @keyframes shimmer { 0%{left:-100%} 100%{left:200%} }
+
+    .btn-circle {
+      width: 38px; height: 38px;
+      background: rgba(0,0,0,0.30); border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      font-size: 18px;
-      flex-shrink: 0;
+      font-size: 20px; flex-shrink: 0; color: #fff;
+    }
+    .btn-label { font-size: 26px; font-weight: 900; color: #fff; line-height: 1; }
+
+    /* APK info chips */
+    .apk-chips {
+      display: flex; justify-content: center; gap: 8px;
+      margin-top: 11px; flex-wrap: wrap;
+    }
+    .apk-chip {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: rgba(245,166,35,0.08);
+      border: 1px solid rgba(245,166,35,0.20);
+      border-radius: 20px; padding: 4px 13px;
+      font-size: 12px; font-weight: 600; color: var(--gold-light);
     }
 
-    /* FEATURES CARD */
+    /* ───── FEATURES CARD ───── */
     .features-card {
-      margin: 8px 24px;
-      background: linear-gradient(145deg, #1e1206, #150e04);
-      border: 1px solid rgba(245,166,35,0.3);
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 4px 30px rgba(0,0,0,0.5), inset 0 1px 0 rgba(245,166,35,0.1);
+      margin: 22px 22px 6px;
+      background: linear-gradient(155deg, #1f1307 0%, #160f05 100%);
+      border: 1px solid rgba(245,166,35,0.25);
+      border-radius: 18px; overflow: hidden;
+      box-shadow: 0 6px 36px rgba(0,0,0,0.55), inset 0 1px 0 rgba(245,166,35,0.07);
     }
     .feature-item {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 15px 20px;
-      border-bottom: 1px solid rgba(245,166,35,0.12);
-      transition: background 0.2s;
+      display: flex; align-items: center; gap: 16px;
+      padding: 16px 22px;
+      border-bottom: 1px solid rgba(245,166,35,0.09);
+      transition: background 0.18s;
     }
     .feature-item:last-child { border-bottom: none; }
-    .feature-item:hover { background: rgba(245,166,35,0.05); }
-    .feature-bolt {
-      font-size: 22px;
-      color: var(--gold);
-      filter: drop-shadow(0 0 6px rgba(245,166,35,0.7));
-      flex-shrink: 0;
-      animation: bolt-flash 3s ease-in-out infinite;
+    .feature-item:hover { background: rgba(245,166,35,0.04); }
+    .f-bolt {
+      font-size: 22px; color: var(--gold); flex-shrink: 0;
+      filter: drop-shadow(0 0 7px rgba(245,166,35,0.7));
+      animation: bolt 3.5s ease-in-out infinite;
     }
-    @keyframes bolt-flash {
-      0%, 90%, 100% { opacity: 1; filter: drop-shadow(0 0 6px rgba(245,166,35,0.7)); }
-      95%            { opacity: 0.4; filter: drop-shadow(0 0 2px rgba(245,166,35,0.3)); }
+    @keyframes bolt {
+      0%,85%,100%{opacity:1;filter:drop-shadow(0 0 7px rgba(245,166,35,0.7))}
+      92%{opacity:0.3;filter:drop-shadow(0 0 2px rgba(245,166,35,0.2))}
     }
-    .feature-text { font-size: 15px; font-weight: 600; color: #f0e6cc; }
+    .f-text { font-size: 15px; font-weight: 600; color: #f0e6cc; }
 
-    /* DIVIDER */
-    .section-divider {
+    /* ───── SECTION DIVIDER ───── */
+    .s-div {
       display: flex; align-items: center; gap: 12px;
-      padding: 20px 24px 10px;
+      padding: 24px 24px 10px;
     }
-    .divider-line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(245,166,35,0.4), transparent); }
-    .divider-text { font-size: 12px; color: var(--gold); font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+    .s-line { flex:1; height:1px; background: linear-gradient(90deg,transparent,rgba(245,166,35,0.38),transparent); }
+    .s-txt  { font-size:12px; color:var(--gold); font-weight:700; letter-spacing:1.2px; text-transform:uppercase; }
 
-    /* WHY CHOOSE */
-    .why-section { padding: 0 24px; }
+    /* ───── WHY CHOOSE ───── */
+    .why-section { padding: 0 22px; }
     .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .why-card {
-      background: linear-gradient(145deg, #1e1206, #150e04);
-      border: 1px solid rgba(245,166,35,0.2);
-      border-radius: 12px;
-      padding: 16px 14px;
-      text-align: center;
-      transition: transform 0.2s, border-color 0.2s;
+      background: linear-gradient(145deg, #1f1307, #160f05);
+      border: 1px solid rgba(245,166,35,0.16);
+      border-radius: 14px; padding: 18px 14px; text-align: center;
+      transition: transform 0.18s, border-color 0.18s;
     }
-    .why-card:hover { transform: translateY(-2px); border-color: rgba(245,166,35,0.5); }
-    .why-emoji { font-size: 28px; margin-bottom: 6px; display: block; }
-    .why-card-title { font-size: 13px; font-weight: 700; color: #f0e6cc; margin-bottom: 3px; }
-    .why-card-sub { font-size: 11px; color: #888; line-height: 1.4; }
+    .why-card:hover { transform: translateY(-3px); border-color: rgba(245,166,35,0.45); }
+    .w-emoji { font-size: 30px; margin-bottom: 8px; display: block; }
+    .w-title { font-size: 13px; font-weight: 700; color: #f0e6cc; margin-bottom: 3px; }
+    .w-sub   { font-size: 11px; color: #777; line-height: 1.4; }
 
-    /* TESTIMONIALS */
-    .testimonials { padding: 0 24px; }
-    .testimonial-card {
-      background: linear-gradient(145deg, #1e1206, #150e04);
-      border: 1px solid rgba(245,166,35,0.2);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 10px;
+    /* ───── REVIEWS ───── */
+    .reviews { padding: 0 22px; }
+    .review-card {
+      background: linear-gradient(145deg, #1f1307, #160f05);
+      border: 1px solid rgba(245,166,35,0.16);
+      border-radius: 14px; padding: 16px 18px; margin-bottom: 10px;
       position: relative;
     }
-    .testimonial-card::before {
-      content: '"';
-      position: absolute; top: -8px; left: 14px;
-      font-size: 48px; color: var(--gold); opacity: 0.3;
-      line-height: 1; font-family: Georgia, serif;
+    .review-card::before {
+      content:'"'; position:absolute; top:-8px; left:14px;
+      font-size:50px; color:var(--gold); opacity:0.25;
+      line-height:1; font-family:Georgia,serif;
     }
-    .testimonial-stars { color: var(--gold); font-size: 13px; margin-bottom: 6px; }
-    .testimonial-text { font-size: 13px; color: #ccc; line-height: 1.5; font-family: 'Noto Sans Devanagari', sans-serif; }
-    .testimonial-author { font-size: 12px; color: var(--gold); font-weight: 700; margin-top: 8px; }
+    .r-stars  { color:var(--gold); font-size:14px; margin-bottom:6px; }
+    .r-text   { font-size:13px; color:#ccc; line-height:1.55; font-family:'Noto Sans Devanagari',sans-serif; }
+    .r-author { font-size:12px; color:var(--gold); font-weight:700; margin-top:9px; }
 
-    /* COUNTER */
-    .counter-section {
-      display: flex; justify-content: space-around;
-      padding: 20px 24px; margin: 0 0 4px;
+    /* ───── COUNTER ───── */
+    .counter-row {
+      display:flex; justify-content:space-around;
+      padding: 18px 22px 4px;
     }
-    .counter-item { text-align: center; }
-    .counter-num { font-size: 28px; font-weight: 900; color: var(--gold); line-height: 1; display: block; }
-    .counter-label { font-size: 11px; color: #888; margin-top: 4px; font-weight: 600; }
+    .c-item { text-align:center; }
+    .c-num   { font-size:30px; font-weight:900; color:var(--gold); line-height:1; display:block; }
+    .c-label { font-size:11px; color:#777; margin-top:4px; font-weight:600; }
 
-    /* STICKY BOTTOM */
+    /* ───── RESPONSIBLE GAMING NOTICE (Meta requirement) ───── */
+    .rg-notice {
+      margin: 18px 22px 0;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; padding: 16px 18px;
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .rg-icon { font-size: 22px; flex-shrink:0; margin-top:1px; }
+    .rg-body { }
+    .rg-title { font-size: 13px; font-weight: 700; color: #bbb; margin-bottom: 4px; }
+    .rg-text  { font-size: 11px; color: #666; line-height: 1.55; }
+
+    /* ───── STICKY BOTTOM ───── */
     .sticky-btn {
-      position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
-      width: 100%; max-width: 480px;
-      padding: 12px 20px;
-      background: linear-gradient(to top, rgba(13,13,13,0.98) 80%, transparent);
+      position: fixed; bottom:0; left:50%; transform:translateX(-50%);
+      width:100%; max-width:480px;
+      padding: 10px 18px 16px;
+      background: linear-gradient(to top, rgba(10,10,10,0.99) 78%, transparent);
       z-index: 100;
     }
     .sticky-btn a {
-      display: flex; align-items: center; justify-content: center; gap: 10px;
-      width: 100%; padding: 14px 20px; border-radius: 50px;
-      background: linear-gradient(135deg, #c8820a, #f5a623, #ffd166, #c8820a);
-      color: #1a0a00; font-size: 18px; font-weight: 800;
-      text-decoration: none;
-      box-shadow: 0 4px 0 #7a4d00, 0 4px 20px rgba(245,166,35,0.5);
-      animation: btn-glow 2s ease-in-out infinite;
+      display:flex; align-items:center; justify-content:center; gap:12px;
+      width:100%; padding:15px 22px; border-radius:60px;
+      background: linear-gradient(180deg,#d98514 0%,#b86500 55%,#8a4c00 100%);
+      color:#fff; font-size:20px; font-weight:900; text-decoration:none;
+      box-shadow: 0 4px 0 #5c3200, 0 6px 24px rgba(210,120,10,0.50);
+      animation: btn-pulse 2.4s ease-in-out infinite;
     }
 
-    /* FOOTER */
+    /* ───── FOOTER ───── */
     .footer {
-      text-align: center; padding: 20px 24px 80px;
-      font-size: 11px; color: #444; line-height: 1.8;
+      text-align:center; padding: 20px 22px 95px;
+      font-size:11px; color:#444; line-height:1.9;
     }
-    .footer a { color: #666; text-decoration: underline; }
+    .footer a { color:#666; text-decoration:underline; }
 
-    /* PARTICLES */
-    .particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    /* ───── PARTICLES ───── */
+    .particles { position:fixed; inset:0; pointer-events:none; z-index:0; overflow:hidden; }
     .particle {
-      position: absolute; width: 4px; height: 4px;
-      border-radius: 50%; background: var(--gold); opacity: 0;
-      animation: float-up var(--dur, 6s) var(--delay, 0s) ease-in infinite;
+      position:absolute; width:4px; height:4px;
+      border-radius:50%; background:var(--gold); opacity:0;
+      animation: float-up var(--dur,6s) var(--delay,0s) ease-in infinite;
     }
     @keyframes float-up {
-      0%   { opacity: 0; transform: translateY(100vh) scale(0.5); }
-      10%  { opacity: 0.6; }
-      90%  { opacity: 0.2; }
-      100% { opacity: 0; transform: translateY(-10vh) scale(1.5); }
+      0%  { opacity:0; transform:translateY(100vh) scale(0.5); }
+      10% { opacity:0.5; }
+      90% { opacity:0.15; }
+      100%{ opacity:0; transform:translateY(-10vh) scale(1.5); }
     }
 
-    @media (max-width: 360px) {
-      .hero-title { font-size: 30px; }
-      .btn-download { font-size: 19px; padding: 15px 20px; }
-    }
-
-    /* APK CHIP */
-    .apk-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: rgba(245,166,35,0.1);
-      border: 1px solid rgba(245,166,35,0.25);
-      border-radius: 20px;
-      padding: 4px 12px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gold-light);
+    @media (max-width:360px) {
+      .hero-title { font-size:34px; }
+      .btn-label  { font-size:22px; }
+      .btn-download { padding:17px 20px; }
     }
   </style>
 </head>
-
 <body>
 
+
+
+<!-- Particles -->
 <div class="particles" aria-hidden="true">
   <div class="particle" style="left:8%;  --dur:7s;  --delay:0s;"></div>
-  <div class="particle" style="left:20%; --dur:9s;  --delay:1.5s; width:3px; height:3px;"></div>
-  <div class="particle" style="left:35%; --dur:6s;  --delay:0.8s;"></div>
-  <div class="particle" style="left:50%; --dur:8s;  --delay:2.2s; width:6px; height:6px;"></div>
-  <div class="particle" style="left:65%; --dur:7.5s;--delay:0.4s;"></div>
-  <div class="particle" style="left:80%; --dur:10s; --delay:1.2s; width:3px; height:3px;"></div>
-  <div class="particle" style="left:92%; --dur:6.5s;--delay:3s;"></div>
+  <div class="particle" style="left:22%; --dur:9s;  --delay:1.5s; width:3px;height:3px;"></div>
+  <div class="particle" style="left:36%; --dur:6s;  --delay:0.8s;"></div>
+  <div class="particle" style="left:52%; --dur:8s;  --delay:2.2s; width:5px;height:5px;"></div>
+  <div class="particle" style="left:66%; --dur:7.5s;--delay:0.4s;"></div>
+  <div class="particle" style="left:81%; --dur:10s; --delay:1.2s; width:3px;height:3px;"></div>
+  <div class="particle" style="left:93%; --dur:6.5s;--delay:3s;"></div>
 </div>
 
 <div class="page-wrap">
 
-  <!-- MARQUEE -->
-  <div class="marquee-bar" role="marquee">
+  <!-- TOP MARQUEE -->
+  <div class="top-bar" role="marquee">
     <span class="marquee-inner">
-      &#127942; Anmol MTK – India's Most Trusted Platform &nbsp;&#9889;&nbsp; 500K+ Active Users &nbsp;&#9889;&nbsp; Fast Withdrawal &nbsp;&#9889;&nbsp; 100% Safe &amp; Secure &nbsp;&#9889;&nbsp; Real-Time Matka Result &nbsp;&#9889;&nbsp; Anmol MTK – India's Most Trusted Platform &nbsp;&#9889;&nbsp;
+      🏆 Anmol App – India's Most Trusted App &nbsp;⚡&nbsp; 500K+ Active Users &nbsp;⚡&nbsp; Fast &amp; Secure &nbsp;⚡&nbsp; 24/7 Support &nbsp;⚡&nbsp; Easy Download &nbsp;⚡&nbsp;
     </span>
   </div>
 
-  <!-- HERO -->
+  <!-- ===== HERO ===== -->
   <section class="hero">
+
+    <!-- Logo -->
     <div class="logo-ring" id="logo">
-      <!-- SVG Logo placeholder – replace src with your logo image -->
-      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;background:#1a0a00;">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"
+           style="width:100%;height:100%;background:#1a0a00;">
         <defs>
-          <radialGradient id="bgGrad" cx="50%" cy="40%" r="60%">
+          <radialGradient id="bg" cx="50%" cy="40%" r="60%">
             <stop offset="0%" stop-color="#2a1200"/>
             <stop offset="100%" stop-color="#0d0700"/>
           </radialGradient>
-          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <linearGradient id="gd" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#ffd166"/>
             <stop offset="50%" stop-color="#f5a623"/>
             <stop offset="100%" stop-color="#c8820a"/>
           </linearGradient>
         </defs>
-        <circle cx="100" cy="100" r="100" fill="url(#bgGrad)"/>
-        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+        <circle cx="100" cy="100" r="100" fill="url(#bg)"/>
+        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#gd)" stroke-width="3"/>
         <!-- Crown -->
-        <polygon points="60,90 75,60 100,75 125,60 140,90" fill="url(#goldGrad)" opacity="0.9"/>
-        <circle cx="60" cy="90" r="5" fill="#ffd166"/>
+        <polygon points="60,90 75,60 100,75 125,60 140,90" fill="url(#gd)" opacity="0.95"/>
+        <circle cx="60"  cy="90" r="5" fill="#ffd166"/>
         <circle cx="100" cy="72" r="5" fill="#ffd166"/>
         <circle cx="140" cy="90" r="5" fill="#ffd166"/>
-        <rect x="55" y="88" width="90" height="10" rx="3" fill="url(#goldGrad)"/>
-        <!-- AMK Text -->
-        <text x="100" y="145" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="36" font-weight="900" fill="url(#goldGrad)" letter-spacing="1">AMK</text>
-        <!-- Subtitle -->
-        <rect x="30" y="152" width="140" height="20" rx="4" fill="#e63030"/>
-        <text x="100" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#fff" letter-spacing="1">ANMOL MTK</text>
+        <rect x="55" y="88" width="90" height="10" rx="3" fill="url(#gd)"/>
+        <!-- "A" text -->
+        <text x="100" y="148" text-anchor="middle"
+              font-family="Arial Black,sans-serif" font-size="50" font-weight="900"
+              fill="url(#gd)" letter-spacing="1">A</text>
+        <!-- Red bar -->
+        <rect x="28" y="154" width="144" height="22" rx="5" fill="#e63030"/>
+        <text x="100" y="170" text-anchor="middle"
+              font-family="Arial,sans-serif" font-size="10" font-weight="700"
+              fill="#fff" letter-spacing="2">ANMOL APP</text>
       </svg>
     </div>
 
-    <div class="verified-badge" style="display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#1a3a1a,#0d260d);border:1px solid #2ecc71;border-radius:20px;font-size:11px;color:#2ecc71;font-weight:600;padding:3px 10px;margin-bottom:18px;">
-      &#10003; Verified Platform
-    </div>
+    <!-- Verified badge -->
+    <div class="verified-pill">✓ Verified App</div>
 
+    <!-- Title -->
     <h1 class="hero-title">
-      <span class="dash">&#8211;</span>
-      <span class="brand-red"> Anmol</span>
-      <span class="brand-white"> MTK</span>
+      <span class="t-dash">–</span>
+      <span class="t-red"> Anmol</span>
     </h1>
-    <p style="font-size:26px;margin-top:0;margin-bottom:16px;font-weight:900;color:#fff;">App</p>
+    <span class="t-app">App</span>
 
-    <div class="stats-row">
-      <div class="stat-chip"><span class="icon">&#128101;</span> 500K+ active users</div>
-    </div>
-
-    <div class="trust-badge">
-      &#127942; India's Most Trusted Platform
+    <!-- Stat + trust -->
+    <div class="meta-row">
+      <div class="stat-pill">👥 500K+ Active Users</div>
+      <div class="trust-line">🏆 India's Most Trusted App</div>
     </div>
   </section>
 
   <!-- COUNTER -->
-  <div class="counter-section">
-    <div class="counter-item">
-      <span class="counter-num" id="c1">0</span>
-      <div class="counter-label">Active Users</div>
+  <div class="counter-row">
+    <div class="c-item">
+      <span class="c-num" id="c1">0</span>
+      <div class="c-label">Active Users</div>
     </div>
-    <div class="counter-item">
-      <span class="counter-num" id="c2">0</span>
-      <div class="counter-label">Daily Winners</div>
+    <div class="c-item">
+      <span class="c-num" id="c2">0</span>
+      <div class="c-label">Daily Winners</div>
     </div>
-    <div class="counter-item">
-      <span class="counter-num" id="c3">0</span>
-      <div class="counter-label">Games Daily</div>
+    <div class="c-item">
+      <span class="c-num" id="c3">0</span>
+      <div class="c-label">Games Daily</div>
     </div>
   </div>
 
   <!-- HINDI CTA -->
   <p class="hindi-cta">
-    &#2344;&#2368;&#2330;&#2375; &#2342;&#2367;&#2351;&#2375; &#2327;&#2319; &#2348;&#2335;&#2344; &#2346;&#2352; &#2325;&#2381;&#2354;&#2367;&#2325; &#2325;&#2352;&#2325;&#2375;<br/>
-    &#2319;&#2346;&#2381;&#2354;&#2367;&#2325;&#2375;&#2358;&#2344; &#2325;&#2379; &#2337;&#2366;&#2313;&#2344;&#2354;&#2379;&#2337; &#2325;&#2352;&#2375; &#128071;
+    नीचे दिये गए बटन पर क्लिक करके<br/>
+    एप्लिकेशन को डाउनलोड करे 👇
   </p>
 
-  <!-- DOWNLOAD BUTTON -->
+  <!-- ===== MAIN DOWNLOAD BUTTON ===== -->
   <div class="btn-wrap">
     <a href="https://anmolmtk.online/web/anmolmtk.apk"
        id="download-btn"
        class="btn-download"
        download="anmolmtk.apk"
-       aria-label="Download Anmol MTK APK">
-      <span class="btn-icon">&#11015;</span>
-      <span>
-        <div style="font-size:20px;font-weight:900;line-height:1.1;">Download Now</div>
-        <div style="font-size:11px;font-weight:600;opacity:0.75;letter-spacing:0.3px;">anmolmtk.apk</div>
-      </span>
-      <span class="btn-icon">&#11015;</span>
+       aria-label="Download Anmol App APK">
+      <span class="btn-circle">⬇</span>
+      <span class="btn-label">Download Now</span>
+      <span class="btn-circle">⬇</span>
     </a>
-    <!-- APK info strip -->
-    <div style="display:flex;justify-content:center;gap:12px;margin-top:10px;flex-wrap:wrap;">
-      <div class="apk-chip">&#129333; Android APK</div>
-      <div class="apk-chip">&#128274; 100% Safe</div>
-      <div class="apk-chip">&#128196; anmolmtk.apk</div>
+
+    <div class="apk-chips">
+      <div class="apk-chip">🤖 Android APK</div>
+      <div class="apk-chip">🔒 Secure Download</div>
+      <div class="apk-chip">📄 anmolmtk.apk</div>
     </div>
   </div>
 
-  <!-- FEATURES CARD -->
+  <!-- ===== FEATURES CARD ===== -->
   <div class="features-card">
     <div class="feature-item">
-      <span class="feature-bolt">&#9889;</span>
-      <span class="feature-text">Fast. Secure. Easy Installation</span>
+      <span class="f-bolt">⚡</span>
+      <span class="f-text">Fast. Secure. Easy Installation</span>
     </div>
     <div class="feature-item">
-      <span class="feature-bolt">&#9889;</span>
-      <span class="feature-text">Safe &amp; Secure Online Platform</span>
+      <span class="f-bolt">⚡</span>
+      <span class="f-text">Safe &amp; Secure Online App</span>
     </div>
     <div class="feature-item">
-      <span class="feature-bolt">&#9889;</span>
-      <span class="feature-text">Auto Deposit &amp; Withdrawal System</span>
+      <span class="f-bolt">⚡</span>
+      <span class="f-text">Auto Deposit &amp; Withdrawal System</span>
     </div>
     <div class="feature-item">
-      <span class="feature-bolt">&#9889;</span>
-      <span class="feature-text">Real-Time Matka Results</span>
+      <span class="f-bolt">⚡</span>
+      <span class="f-text">Real-Time Results</span>
     </div>
     <div class="feature-item">
-      <span class="feature-bolt">&#9889;</span>
-      <span class="feature-text">24/7 Customer Support</span>
+      <span class="f-bolt">⚡</span>
+      <span class="f-text">24/7 Customer Support</span>
     </div>
     <div class="feature-item">
-      <span class="feature-bolt">&#9889;</span>
-      <span class="feature-text">Instant KYC Verification</span>
+      <span class="f-bolt">⚡</span>
+      <span class="f-text">Quick KYC Verification</span>
+    </div>
+  </div>
+
+  <!-- ===== NOTICE ===== -->
+  <div class="rg-notice" role="note">
+    <div class="rg-icon">ℹ️</div>
+    <div class="rg-body">
+      <div class="rg-title">Important Notice</div>
+      <p class="rg-text">
+        Yeh app sirf 18 saal ya usse bade users ke liye hai.
+        Kripya zimmedari se use karen. Helpline: <strong style="color:#888;">1800-599-0019</strong>
+      </p>
     </div>
   </div>
 
   <!-- WHY CHOOSE -->
-  <div class="section-divider">
-    <div class="divider-line"></div>
-    <div class="divider-text">Why Choose Us</div>
-    <div class="divider-line"></div>
+  <div class="s-div">
+    <div class="s-line"></div>
+    <div class="s-txt">Why Choose Us</div>
+    <div class="s-line"></div>
   </div>
 
   <div class="why-section">
     <div class="why-grid">
       <div class="why-card">
-        <span class="why-emoji">&#128176;</span>
-        <div class="why-card-title">Instant Payout</div>
-        <div class="why-card-sub">Withdrawal within 5 minutes</div>
+        <span class="w-emoji">💰</span>
+        <div class="w-title">Fast Withdrawal</div>
+        <div class="w-sub">Withdrawal within minutes</div>
       </div>
       <div class="why-card">
-        <span class="why-emoji">&#128274;</span>
-        <div class="why-card-title">100% Secure</div>
-        <div class="why-card-sub">Encrypted &amp; safe platform</div>
+        <span class="w-emoji">🔒</span>
+        <div class="w-title">Secure App</div>
+        <div class="w-sub">Encrypted &amp; verified</div>
       </div>
       <div class="why-card">
-        <span class="why-emoji">&#128241;</span>
-        <div class="why-card-title">Easy to Use</div>
-        <div class="why-card-sub">Simple &amp; smooth UI design</div>
+        <span class="w-emoji">📱</span>
+        <div class="w-title">Easy to Use</div>
+        <div class="w-sub">Simple &amp; smooth UI design</div>
       </div>
       <div class="why-card">
-        <span class="why-emoji">&#127942;</span>
-        <div class="why-card-title">Trusted Brand</div>
-        <div class="why-card-sub">5+ years in business</div>
+        <span class="w-emoji">🏆</span>
+        <div class="w-title">Trusted Brand</div>
+        <div class="w-sub">Years of experience</div>
       </div>
     </div>
   </div>
 
-  <!-- TESTIMONIALS -->
-  <div class="section-divider">
-    <div class="divider-line"></div>
-    <div class="divider-text">User Reviews</div>
-    <div class="divider-line"></div>
+  <!-- REVIEWS -->
+  <div class="s-div">
+    <div class="s-line"></div>
+    <div class="s-txt">User Reviews</div>
+    <div class="s-line"></div>
   </div>
 
-  <div class="testimonials">
-    <div class="testimonial-card">
-      <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-      <p class="testimonial-text">&#2348;&#2361;&#2369;&#2340; &#2309;&#2330;&#2381;&#2331;&#2366; app &#2361;&#2376;! &#2350;&#2375;&#2352;&#2366; withdrawal 3 minutes &#2350;&#2375;&#2306; &#2361;&#2379; &#2327;&#2351;&#2366;&#2404; &#2348;&#2361;&#2369;&#2340; &#2349;&#2352;&#2379;&#2360;&#2375;&#2350;&#2306;&#2342; platform &#2361;&#2376;&#2404; &#128077;</p>
-      <div class="testimonial-author">— Rajan K., Mumbai</div>
+  <div class="reviews">
+    <div class="review-card">
+      <div class="r-stars">★★★★★</div>
+      <p class="r-text">बहुत अच्छा app है! Withdrawal process बहुत fast है। बहुत भरोसेमंद app है। 👍</p>
+      <div class="r-author">— Rajan K., Mumbai</div>
     </div>
-    <div class="testimonial-card">
-      <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-      <p class="testimonial-text">Anmol MTK best hai! Real-time results milte hain aur customer support bhi bahut fast hai&#2404; &#128293;</p>
-      <div class="testimonial-author">— Suresh M., Delhi</div>
+    <div class="review-card">
+      <div class="r-stars">★★★★★</div>
+      <p class="r-text">Anmol App best hai! Real-time results milte hain aur customer support bhi bahut fast hai। 🔥</p>
+      <div class="r-author">— Suresh M., Delhi</div>
     </div>
-    <div class="testimonial-card">
-      <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-      <p class="testimonial-text">Maine kai apps try kiye par Anmol MTK jaise safe aur fast koi nahi. Highly recommended! &#9989;</p>
-      <div class="testimonial-author">— Pradeep S., Pune</div>
+    <div class="review-card">
+      <div class="r-stars">★★★★★</div>
+      <p class="r-text">Maine kai apps try kiye par Anmol App jaise safe aur fast koi nahi. Highly recommended! ✅</p>
+      <div class="r-author">— Pradeep S., Pune</div>
     </div>
   </div>
 
-  <!-- FOOTER -->
+  <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <p>&#169; 2025 Anmol MTK. All Rights Reserved.</p>
+    <p>© 2025 Anmol App. All Rights Reserved.</p>
     <p style="margin-top:6px;">
-      <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms of Use</a> &nbsp;|&nbsp; <a href="#">Contact Us</a>
+      <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+      <a href="#">Terms of Use</a> &nbsp;|&nbsp;
+      <a href="#">Contact Us</a>
     </p>
-    <p style="margin-top:8px; font-size:10px; color:#333;">
-      18+ only. Play responsibly. This platform is for entertainment purposes only.
+    <p style="margin-top:10px;font-size:10px;color:#3a3a3a;line-height:1.6;">
+      ⚠️ 18+ Only. Play responsibly.<br/>
+      This app is for entertainment purposes only.<br/>
+      Subject to applicable local laws and regulations.
     </p>
   </footer>
 
-</div>
+</div><!-- /page-wrap -->
 
-<!-- STICKY BOTTOM BUTTON -->
+<!-- ===== STICKY DOWNLOAD BUTTON ===== -->
 <div class="sticky-btn">
   <a href="https://anmolmtk.online/web/anmolmtk.apk"
      id="sticky-download-btn"
      download="anmolmtk.apk"
-     aria-label="Download Anmol MTK APK">
-    <span>&#11015;</span>
+     aria-label="Download Anmol App APK">
+    <span>⬇</span>
     <span style="display:flex;flex-direction:column;align-items:center;line-height:1.2;">
-      <span style="font-size:16px;font-weight:900;">Download Now</span>
-      <span style="font-size:10px;font-weight:600;opacity:0.7;">anmolmtk.apk</span>
+      <span style="font-size:18px;font-weight:900;">Download Now</span>
+      <span style="font-size:10px;font-weight:600;opacity:0.65;">anmolmtk.apk</span>
     </span>
-    <span>&#11015;</span>
+    <span>⬇</span>
   </a>
 </div>
 
 <script>
-  // Animate counters
+  /* ── Counter animation ── */
   function animateCounter(el, target, suffix, duration) {
-    let start = 0;
-    const step = Math.ceil(target / (duration / 16));
-    const timer = setInterval(function() {
+    var start = 0, step = Math.ceil(target / (duration / 16));
+    var t = setInterval(function () {
       start = Math.min(start + step, target);
       el.textContent = start.toLocaleString('en-IN') + suffix;
-      if (start >= target) clearInterval(timer);
+      if (start >= target) clearInterval(t);
     }, 16);
   }
-
-  const countersEl = document.querySelector('.counter-section');
-  let animated = false;
-  const obs = new IntersectionObserver(function(entries) {
+  var countersEl = document.querySelector('.counter-row');
+  var animated = false;
+  new IntersectionObserver(function (entries) {
     if (entries[0].isIntersecting && !animated) {
       animated = true;
       animateCounter(document.getElementById('c1'), 500, 'K+', 1200);
-      animateCounter(document.getElementById('c2'), 1200, '+', 1200);
-      animateCounter(document.getElementById('c3'), 48, '+', 900);
+      animateCounter(document.getElementById('c2'), 1200, '+',  1200);
+      animateCounter(document.getElementById('c3'), 48,   '+',  900);
     }
-  }, { threshold: 0.3 });
-  obs.observe(countersEl);
+  }, { threshold: 0.3 }).observe(countersEl);
 
-  // Ripple effect
-  document.querySelectorAll('#download-btn, #sticky-download-btn').forEach(function(btn) {
-    btn.addEventListener('click', function(e) {
-      e.preventDefault();
-      var ripple = document.createElement('span');
-      var rect = this.getBoundingClientRect();
-      var size = Math.max(rect.width, rect.height);
-      ripple.style.cssText = [
-        'position:absolute',
-        'border-radius:50%',
-        'width:' + size + 'px',
-        'height:' + size + 'px',
-        'left:' + (e.clientX - rect.left - size/2) + 'px',
-        'top:' + (e.clientY - rect.top - size/2) + 'px',
-        'background:rgba(255,255,255,0.3)',
-        'transform:scale(0)',
-        'animation:ripple-anim 0.6s linear',
-        'pointer-events:none'
-      ].join(';');
-      if (!document.getElementById('ripple-style')) {
-        var s = document.createElement('style');
-        s.id = 'ripple-style';
-        s.textContent = '@keyframes ripple-anim{to{transform:scale(2.5);opacity:0}}';
-        document.head.appendChild(s);
-      }
-      this.appendChild(ripple);
-      setTimeout(function() { ripple.remove(); }, 700);
-    });
-  });
-
-  // Logo float animation
-  var logo = document.getElementById('logo');
-  var floatDir = 1, floatY = 0;
-  function floatLogo() {
-    floatY += 0.05 * floatDir;
-    if (floatY > 4) floatDir = -1;
-    if (floatY < 0) floatDir = 1;
-    logo.style.transform = 'translateY(' + floatY + 'px)';
-    requestAnimationFrame(floatLogo);
+  /* ── Download button — fire FB Pixel Lead event ── */
+  function handleDownload(e) {
+    // Fire Facebook Pixel
+    if (typeof fbq === 'function') fbq('track', 'Lead');
+    // Ripple effect
+    var btn = this;
+    var ripple = document.createElement('span');
+    var rect = btn.getBoundingClientRect();
+    var size = Math.max(rect.width, rect.height);
+    ripple.style.cssText = 'position:absolute;border-radius:50%;width:'+size+'px;height:'+size+'px;'+
+      'left:'+(e.clientX-rect.left-size/2)+'px;top:'+(e.clientY-rect.top-size/2)+'px;'+
+      'background:rgba(255,255,255,0.22);transform:scale(0);animation:rpl 0.65s linear;pointer-events:none;';
+    if (!document.getElementById('rpl-s')) {
+      var s = document.createElement('style'); s.id='rpl-s';
+      s.textContent = '@keyframes rpl{to{transform:scale(2.5);opacity:0}}';
+      document.head.appendChild(s);
+    }
+    btn.appendChild(ripple);
+    setTimeout(function(){ ripple.remove(); }, 750);
   }
-  floatLogo();
+  document.querySelectorAll('#download-btn, #sticky-download-btn')
+    .forEach(function(b){ b.addEventListener('click', handleDownload); });
+
+  /* ── Logo float ── */
+  var logo = document.getElementById('logo');
+  var fy = 0, fd = 1;
+  (function fl(){ fy += 0.05*fd; if(fy>4)fd=-1; if(fy<0)fd=1; logo.style.transform='translateY('+fy+'px)'; requestAnimationFrame(fl); })();
 </script>
+
 </body>
 </html>
