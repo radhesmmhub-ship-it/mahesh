@@ -23,7 +23,12 @@ fbq('track','PageView');
 <style>
 body{
 margin:0;
-font-family:Arial;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-family:Arial, sans-serif;
 color:white;
 text-align:center;
 background:#000;
@@ -40,45 +45,12 @@ height:130px;
 border-radius:50%;
 border:5px solid gold;
 box-shadow:0 0 40px gold;
-margin-top:35px;
 object-fit:cover;
-}
-
-h1{
-color:gold;
-letter-spacing:3px;
-}
-
-/* STATS */
-.stats{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:12px;
-max-width:420px;
-margin:auto;
-margin-top:25px;
-}
-
-.stat{
-padding:18px;
-border-radius:12px;
-background:#151515;
-}
-
-.box1{box-shadow:0 0 20px gold;}
-.box2{box-shadow:0 0 20px #00aaff;}
-.box3{box-shadow:0 0 20px #ff00cc;}
-
-/* JOIN TEXT */
-.join-text{
-margin-top:25px;
-font-size:18px;
-font-weight:bold;
 }
 
 /* BUTTON */
 .join{
-margin-top:15px;
+margin-top:30px;
 }
 
 .join button{
@@ -97,22 +69,6 @@ animation:pulse 1.5s infinite;
 0%{box-shadow:0 0 10px red;}
 50%{box-shadow:0 0 35px red;}
 100%{box-shadow:0 0 10px red;}
-}
-
-/* FEATURES */
-.features{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:12px;
-max-width:360px;
-margin:auto;
-margin-top:30px;
-}
-
-.feature{
-padding:15px;
-border-radius:10px;
-background:#1c1c1c;
 }
 </style>
 
@@ -149,42 +105,13 @@ function joinChannel() {
 </noscript>
 
 <div class="profile">
-<img src="mahesh-jaipur.jpg" alt="Mahesh Jaipur">
-</div>
-
-<h1>MAHESH JAIPUR</h1>
-<p>👥 1.3M+ Active Members</p>
-
-<div class="stats">
-<div class="stat box1">
-<h2>136K</h2>
-<p>Match Tips</p>
-</div>
-<div class="stat box2">
-<h2>98%</h2>
-<p>Win Rate</p>
-</div>
-<div class="stat box3">
-<h2>4.9⭐</h2>
-<p>Rating</p>
-</div>
-</div>
-
-<div class="join-text">
-👇 चैनल जॉइन करने के लिए नीचे बटन दबाएं 👇
+  <img src="mahesh-jaipur.jpg" alt="Mahesh Jaipur">
 </div>
 
 <div class="join">
-<button type="button" onclick="joinChannel()">
-JOIN TELEGRAM CHANNEL
-</button>
-</div>
-
-<div class="features">
-<div class="feature">✔ Verified</div>
-<div class="feature">🔒 Secure</div>
-<div class="feature">📈 Profitable</div>
-<div class="feature">⭐ Top Rated</div>
+  <button type="button" onclick="joinChannel()">
+    JOIN FREE TELEGRAM CHANNEL
+  </button>
 </div>
 </body>
 </html>
